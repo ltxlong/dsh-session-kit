@@ -67,14 +67,14 @@ If updating to dsh version 0.1.5 causes a session loading failure error, such as
 <img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/1949115e-3db0-4631-96fa-59cfb0a52c20" />
 <img width="1714" height="1343" alt="image" src="https://github.com/user-attachments/assets/9b89bc38-9990-4f89-969d-874fd72002ed" />
 <img width="1708" height="1306" alt="image" src="https://github.com/user-attachments/assets/6487fa27-a3a9-4e2d-a4d9-fb68c914c106" />
-<img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/f6170126-9d33-451e-a333-377997b6695e" />
+<img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/009a7cd1-12f9-4202-84cc-6918e52e38b4" />
 <img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/858c6b30-d696-44d7-a70d-7c4bafc89da8" />
 <img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/093eff37-954a-452a-902b-ad1f61fcceea" />
 <img width="2518" height="1594" alt="image" src="https://github.com/user-attachments/assets/66843588-d7d2-4e15-b2e2-896560ad953e" />
 <img width="1712" height="1283" alt="image" src="https://github.com/user-attachments/assets/21a7646c-0cbe-4f3c-98c9-fb056119b19e" />
 <img width="2033" height="1188" alt="image" src="https://github.com/user-attachments/assets/694ed4ce-0ed8-4f0f-b1de-9f42f8930288" />
 <img width="2032" height="1180" alt="image" src="https://github.com/user-attachments/assets/473eee5f-2ac4-4714-bfc0-a7dfac1e43b7" />
-<img width="2518" height="1594" alt="image" src="https://github.com/user-attachments/assets/6edb3176-9331-4328-a3dc-9aecf3d2cf01" />
+<img width="1893" height="1463" alt="image" src="https://github.com/user-attachments/assets/283e02ce-0ed4-4fd3-ad2e-c98c76a53ed5" />
 <img width="1376" height="1201" alt="image" src="https://github.com/user-attachments/assets/cb153e2a-0ff6-4918-9885-550b4b8f8770" />
 <img width="1369" height="1169" alt="image" src="https://github.com/user-attachments/assets/1bf35406-9e3d-49e1-948e-8b1839879e20" />
 <img width="1350" height="1205" alt="image" src="https://github.com/user-attachments/assets/f54974fe-1bfe-40b6-b603-fcf4c2362f4f" />
