@@ -68,6 +68,7 @@ If updating to dsh version 0.1.5 causes a session loading failure error, such as
 <img width="1714" height="1343" alt="image" src="https://github.com/user-attachments/assets/9b89bc38-9990-4f89-969d-874fd72002ed" />
 <img width="1708" height="1306" alt="image" src="https://github.com/user-attachments/assets/6487fa27-a3a9-4e2d-a4d9-fb68c914c106" />
 <img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/009a7cd1-12f9-4202-84cc-6918e52e38b4" />
+<img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/9f22f6dc-a77a-455d-a5cf-80a9a478b2a4" />
 <img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/858c6b30-d696-44d7-a70d-7c4bafc89da8" />
 <img width="2238" height="1434" alt="image" src="https://github.com/user-attachments/assets/093eff37-954a-452a-902b-ad1f61fcceea" />
 <img width="2518" height="1594" alt="image" src="https://github.com/user-attachments/assets/66843588-d7d2-4e15-b2e2-896560ad953e" />
