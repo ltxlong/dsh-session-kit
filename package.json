@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-kit",
-  "version": "9.1.0",
+  "version": "9.2.0",
   "license": "MIT",
   "description": "会话管理菜单、归档管理、轮次级删除、重新生成、记忆管理、任务管理、话题导航、人格情绪。Conversation management menu, archive management, round-level deletion, regeneration, memory management, task management, topic navigation, personality emotions.",
   "keywords": [
@@ -26,6 +26,9 @@
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
   },
   "publishConfig": { "access": "public" },
   "optionalDependencies": {
@@ -53,27 +56,28 @@
     "bundle": { "patch": "./cordis.patch.yml" }
   },
   "peerDependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "^18.2.0 || ^19",
+    "react-dom": "^18.2.0 || ^19",
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-api-remotes": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-api-session-controller": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-api-workspace-controller": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-connection": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-locale": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-chat": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-conversation": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-primitives": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-renderer": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-session": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-workspace": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-session-log-export": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-storage-domain": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-system-prompt": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-llm": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-session": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-compaction-basic": "^0.2.0-rc.1",
+    "@deepseek-ai/dsh-api-remotes": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-api-session-controller": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-api-workspace-controller": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-connection": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-locale": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-chat": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-conversation": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-primitives": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-renderer": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-session": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-workspace": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-session-log-export": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-storage-domain": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-system-prompt": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-llm": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-session": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-session-store": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-compaction-basic": "^0.3.0-rc.2",
     "zod": "^4.4.3"
   },
   "peerDependenciesMeta": {
